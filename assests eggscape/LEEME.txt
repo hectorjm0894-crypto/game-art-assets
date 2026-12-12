@@ -1,0 +1,25 @@
+EGGSCAPE - ASSETS
+=================
+
+animales/  (30 archivos PNG, 256x256, fondo transparente)
+  Un archivo por animal y por pose: NN_animal_pose.png
+  Animales (orden del juego): 01 gallina, 02 pato, 03 canario, 04 faisan, 05 rana,
+  06 gecko, 07 hormiga, 08 abeja, 09 mariposa, 10 caracol.
+  Poses: dormido, sorprendido, enojado (correr enojado).
+  Todos estan al mismo tamano de pixel que en tu imagen original (sin agrandar),
+  centrados en horizontal y apoyados abajo, asi que la escala entre animales se conserva
+  y los pies quedan siempre a la misma altura. Es util para animar en otra app.
+
+efectos/nube_pelea.png  (PNG con fondo transparente)
+  Nube de pelea de tu imagen, sin fondo y recoloreada a la paleta de los animales
+  (crema, naranja, amarillo y contornos marrones). Resolucion original recortada.
+
+atlas/atlas_animales_192.png  (1920x576, fondo transparente)
+  Los mismos 30 dibujos en una sola hoja, celdas de 192x192.
+  Columnas = animales en el orden de arriba. Filas = dormido, sorprendido, enojado.
+  Es el que usa el juego, a menor resolucion.
+
+Notas
+  - En algunos dibujos quedaron restos de la sombra pintada bajo los pies.
+  - En el pato sorprendido aparece el texto "quack!" del dibujo original.
+  - Los animales vienen de las hojas generadas en Higgsfield.
